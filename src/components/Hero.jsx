@@ -30,7 +30,7 @@ export default function Hero() {
 
           <div className="mt-8 flex flex-wrap gap-3 text-sm text-slate-300">
             <span className="glass rounded-full px-4 py-2">Noida</span>
-            <span className="glass rounded-full px-4 py-2">CSE, 2023-2027</span>
+            <span className="glass rounded-full px-4 py-2">CSE </span>
             <span className="glass rounded-full px-4 py-2">Web Security Intern</span>
             <span className="glass rounded-full px-4 py-2">SOC / VAPT / Linux</span>
           </div>
