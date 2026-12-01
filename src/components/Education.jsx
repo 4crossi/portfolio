@@ -4,8 +4,6 @@ const education = [
   {
     degree: "B.Tech, Computer Science & Engineering",
     org: "Galgotias College Of Engineering And Technology",
-    period: "2023 - 2027",
-    note: "Current degree",
   },
   {
     degree: "Senior Secondary (XII), CISCE Science",
