@@ -2,14 +2,22 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    role: "Web Security Intern",
-    org: "Eduskills, Virtual",
-    period: "Oct 2025 - Dec 2025",
+    role: "Web Security Intern, Free Lancer Data Annotation",
+    org: "Eduskills, Work",
+    period: "Oct 2025 - Dec 2025, ..",
     details: [
       "Learned and applied web application security concepts including reconnaissance and vulnerability assessment.",
       "Worked with Linux-based security tools to identify and analyze common web vulnerabilities.",
       "Performed basic penetration testing and bug hunting tasks in practical lab environments.",
       "Strengthened problem-solving and analytical skills through hands-on cybersecurity assignments and projects.",
+      
+      "DATA ANNOTATION"
+     " Worked as a freelance data annotation and video labelling worker on image and video datasets,
+      "Used CVAT and related annotation tools to label data accurately.
+      "Performed quality checks and validation of annotated data.
+      "Followed project guidelines to maintain consistency and accuracy, and met delivery deadlines.
+
+      
     ],
   },
   {
@@ -19,6 +27,8 @@ const experiences = [
     details: [
       "Managed website structure and SEO performance.",
       "Maintained uptime and performance of business websites.",
+      
+      
     ],
   },
 ];
